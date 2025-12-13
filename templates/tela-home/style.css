@@ -1,0 +1,36 @@
+.nav-bar-pedro{
+    background-color: #004853;
+}
+
+.sidebar {
+    background-color: #003840;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.card {
+    border-radius: 12px;
+}
+
+.card h3 {
+    margin-top: 10px;
+}
+
+.card-shadow {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.27);
+}
+
+form .form-control,
+form .form-select {
+    border-radius: 8px;
+}
+
+.table th {
+    font-weight: 600;
+}
+
+.table td {
+    vertical-align: middle;
+}
+
+
